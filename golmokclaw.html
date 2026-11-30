@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.1.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 세 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.2.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 네 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,9 +49,9 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.1.0</p>
+  <p class="eyebrow">개발 명세서 · v1.2.0</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
-  <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 세 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모입니다.</p>
+  <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 네 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다.</p>
   <div class="stat-row">
     <div class="stat"><span class="stat-num">3</span><span class="stat-label">뽑기 기계</span></div>
     <div class="stat"><span class="stat-num">313</span><span class="stat-label">인형 종류</span></div>
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.1.0/GolmokClaw-1.1.0.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.2.0/GolmokClaw-1.2.0.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 36,692,601바이트 (35.0MiB) · 1.1.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.1.0 (2026-12-01) · 작성 2026-12-01</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 36,700,793바이트 (35.0MiB) · 1.2.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.2.0 (2026-12-01) · 작성 2026-12-01</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -127,12 +127,12 @@
   <div class="spec-header">
     <div class="spec-header-text">
       <h2 id="dollsTitle">기계 · 인형</h2>
-      <p>세 대의 기계, 골목 친구들, 계란이와 에그 302종</p>
+      <p>네 대의 기계, 골목 친구들, 바다 친구들, 계란이와 에그 302종</p>
     </div>
   </div>
 
   <div class="card" id="gc-machines">
-    <h3>4. 세 대의 기계</h3>
+    <h3>4. 네 대의 기계</h3>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">기계</th><th scope="col">이름</th><th scope="col">색</th><th scope="col">들어 있는 인형</th><th scope="col">위치</th></tr></thead>
@@ -140,6 +140,7 @@
           <tr><td class="nowrap">1번</td><td class="nowrap"><strong>인형뽑기</strong></td><td class="nowrap">빨강</td><td>골목 친구들 10종</td><td class="nowrap">안쪽 벽 가운데</td></tr>
           <tr><td class="nowrap">2번</td><td class="nowrap"><strong>계란이</strong></td><td class="nowrap">노랑</td><td>계란이 1종 (간판 위에 계란이 그림)</td><td class="nowrap">안쪽 벽 왼쪽</td></tr>
           <tr><td class="nowrap">3번</td><td class="nowrap"><strong>에그 뽑기</strong></td><td class="nowrap">보라</td><td>계란이의 모험 계란 302종 (간판 위에 자수정 운영진 계란)</td><td class="nowrap">오른쪽 벽</td></tr>
+          <tr><td class="nowrap">4번</td><td class="nowrap"><strong>바다 친구들</strong></td><td class="nowrap">청록</td><td>바다 친구들 5종 (간판 위에 문어 인형)</td><td class="nowrap">왼쪽 벽</td></tr>
         </tbody>
       </table>
     </div>
@@ -162,8 +163,22 @@
     </div>
   </div>
 
+  <div class="card" id="gc-sea">
+    <h3>6. 바다 친구들 (4번 기계)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">인형</th><th scope="col">나오는 정도</th></tr></thead>
+        <tbody>
+          <tr><td>말랑 문어 · 볼록 복어</td><td class="nowrap">자주</td></tr>
+          <tr><td>느림보 거북 · 둥실 해파리</td><td class="nowrap">자주</td></tr>
+          <tr><td>보라 가오리</td><td class="nowrap">드묾 (넓적하고 커서 잡기도 어려움)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
   <div class="card" id="gc-eggs">
-    <h3>6. 계란이와 에그 302종</h3>
+    <h3>7. 계란이와 에그 302종</h3>
     <ul>
       <li><strong>계란이</strong>(2번 기계): 노른자에 감은 눈 두 줄과 작은 “c” 입이 있는 납작한 계란 프라이 인형입니다. 납작해서 집기 어렵습니다.</li>
       <li><strong>에그 302종</strong>(3번 기계): 계란이의 모험 옷장에 있는 계란 302종을 그 게임의 그림 그대로 입힌 계란 인형입니다. 앞면에는 웃는 얼굴과 무늬, 뒷면에는 무늬만 있고, 모자 · 귀 · 고리 같은 장식은 껍질 밖으로 튀어나와 있습니다.</li>
@@ -186,7 +201,7 @@
   </div>
 
   <div class="card" id="gc-coins">
-    <h3>7. 코인</h3>
+    <h3>8. 코인</h3>
     <ul>
       <li>처음에 코인 10개로 시작하고, 30초마다 1개씩 다시 생겨 10개까지 모입니다. 게임을 꺼 둔 동안에도 시간이 흐릅니다.</li>
       <li>한 기계의 인형을 모두 모으면 선물로 코인 10개를 받습니다. 선물로 받은 코인은 10개를 넘어도 그대로 남습니다.</li>
@@ -195,7 +210,7 @@
   </div>
 
   <div class="card" id="gc-grab">
-    <h3>8. 잡기와 행운 램프</h3>
+    <h3>9. 잡기와 행운 램프</h3>
     <ul>
       <li>발톱이 인형의 가운데를 감싸고 아래쪽까지 들어갈수록 잘 잡힙니다. 크고 무거운 인형일수록 놓치기 쉽습니다.</li>
       <li>집게 힘은 판마다 조금씩 다르고, 다 올라가 멈추는 순간이나 꺼내는 곳으로 가는 도중에 인형이 빠질 수 있습니다. 가다가 빠진 인형이 꺼내는 곳에 떨어지면 그대로 뽑힙니다.</li>
@@ -204,17 +219,17 @@
   </div>
 
   <div class="card" id="gc-shelf">
-    <h3>9. 선반과 에그 도감</h3>
+    <h3>10. 선반과 에그 도감</h3>
     <ul>
-      <li><strong>내가 뽑은 인형 선반</strong>: 골목 친구들 10종과 계란이를 칸마다 올려 두고, 아직 못 뽑은 인형은 어두운 모양과 “???”로 보여 줍니다. 다 모은 줄에는 “다 모았어요” 도장이 찍힙니다.</li>
+      <li><strong>내가 뽑은 인형 선반</strong>: 골목 친구들 10종, 계란이, 바다 친구들 5종을 칸마다 올려 두고, 아직 못 뽑은 인형은 어두운 모양과 “???”로 보여 줍니다. 다 모은 줄에는 “다 모았어요” 도장이 찍힙니다.</li>
       <li><strong>에그 도감</strong>: 계란판 모양 게시판에 30종씩 11쪽으로 302종을 보여 줍니다. 뽑은 계란은 그림이, 못 뽑은 계란은 어두운 모양과 번호가 보입니다.</li>
     </ul>
   </div>
 
   <div class="card" id="gc-save">
-    <h3>10. 기록</h3>
+    <h3>11. 기록</h3>
     <ul>
-      <li>코인, 뽑은 인형, 기계별 행운 램프, 설정이 기기에 저장됩니다.</li>
+      <li>코인, 뽑은 인형, 기계별 행운 램프, 설정이 기기에 저장됩니다. 찍은 사진은 기록과 따로 사진 폴더에 저장되어, 기록을 지워도 남습니다.</li>
       <li>메뉴의 기록 지우기는 인형 · 코인 · 행운 램프만 처음으로 돌리고 설정은 그대로 둡니다. 지우기 전에 한 번 더 묻습니다.</li>
     </ul>
   </div>
@@ -234,7 +249,7 @@
   </div>
 
   <div class="card" id="gc-controls">
-    <h3>11. 조작</h3>
+    <h3>12. 조작</h3>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">하는 일</th><th scope="col">키보드 · 마우스</th><th scope="col">게임패드</th><th scope="col">휴대폰</th></tr></thead>
@@ -248,6 +263,7 @@
           <tr><td>인형 꺼내기</td><td>F, 꺼내는 곳 클릭</td><td>A</td><td>[꺼내기]</td></tr>
           <tr><td>기계에서 물러나기</td><td>Q</td><td>B</td><td>[물러나기]</td></tr>
           <tr><td>에그 도감 쪽 넘기기</td><td>← →</td><td>십자 버튼</td><td>[이전 쪽] [다음 쪽]</td></tr>
+          <tr><td>사진 찍기</td><td>P</td><td>Back</td><td>[사진]</td></tr>
           <tr><td>메뉴 · 전체 화면</td><td>Esc · F11</td><td>Start</td><td>[메뉴]</td></tr>
         </tbody>
       </table>
@@ -255,24 +271,26 @@
   </div>
 
   <div class="card" id="gc-ui">
-    <h3>12. 화면과 설정</h3>
+    <h3>13. 화면과 설정</h3>
     <ul>
       <li>글자는 기계의 전광판과 같은 픽셀 글꼴을 씁니다. 상황에 맞는 키 안내가 왼쪽 아래 키캡 모양으로 나오고, 누르면 그대로 동작합니다.</li>
       <li>기계 앞 전광판에 남은 코인 · 남은 시간 · 안내 문구가, 뽑기에 성공하면 화면 위에 알림이 뜹니다.</li>
       <li>메뉴는 기계의 “점검 메뉴” 화면 모양입니다. 설정에서 배경음 · 효과음 크기, 전체 화면, 그래픽(낮음 · 보통 · 높음), 마우스 · 화면 끌기 감도를 바꿉니다.</li>
       <li>가게에는 잔잔한 배경 음악과 형광등 · 빗소리가 흐릅니다.</li>
+      <li><strong>사진 찍기</strong>: 키 안내와 코인 표시를 숨기고 지금 보는 장면을 PNG로 저장합니다. 셔터 소리와 함께 화면이 번쩍이고, 찍힌 사진이 잠깐 화면 구석에 나타납니다. 사진 오른쪽 아래에는 “골목 뽑기방 · 날짜”가 찍힙니다.</li>
+      <li>메뉴의 <strong>사진첩</strong>에서 최근 사진과 저장 위치를 보고 사진 폴더를 엽니다. Windows는 사진 폴더 안 “골목 뽑기방” 폴더, 안드로이드는 휴대폰 사진 폴더에 저장합니다.</li>
     </ul>
   </div>
 
   <div class="card" id="gc-install">
-    <h3>13. 설치와 새 버전</h3>
+    <h3>14. 설치와 새 버전</h3>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.1.0.exe</td><td class="num">36,957,200</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.1.0-windows.zip</td><td class="num">48,025,847</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.1.0.apk</td><td class="num">36,692,601</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.2.0.exe</td><td class="num">36,967,309</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.2.0-windows.zip</td><td class="num">48,033,183</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.2.0.apk</td><td class="num">36,700,793</td></tr>
         </tbody>
       </table>
     </div>
@@ -283,11 +301,12 @@
   </div>
 
   <div class="card" id="gc-history">
-    <h3>14. 업데이트 기록</h3>
+    <h3>15. 업데이트 기록</h3>
     <div class="table-wrap">
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.2.0</td><td class="nowrap">2026. 12. 1.</td><td>4번 기계 바다 친구들(문어 · 복어 · 거북 · 해파리 · 가오리), 선반 바다 친구들 칸, 사진 찍기와 사진첩, 선반 보기 화면 맞춤</td></tr>
           <tr><td class="nowrap">v1.1.0</td><td class="nowrap">2026. 12. 1.</td><td>노란 계란이 기계와 보라색 에그 뽑기 기계(계란 302종, 에그 도감), 세트 완성 선물, 배경 음악과 가게 소리, 설정(음량 · 화면 · 그래픽 · 감도), 새 버전 알림, 안드로이드 앱과 화면 조작, Windows 설치 프로그램, 내려받기 페이지</td></tr>
           <tr><td class="nowrap">v1.0.0</td><td class="nowrap">2026. 11. 30.</td><td>첫 공개: 처음 화면(YOOL 제작), 1인칭 가게, 1번 기계와 골목 친구들 10종, 선반, 행운 램프</td></tr>
         </tbody>

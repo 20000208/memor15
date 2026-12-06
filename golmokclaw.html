@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.6.2 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.6.4 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,7 +49,7 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.6.2</p>
+  <p class="eyebrow">개발 명세서 · v1.6.4</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
   <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 다섯 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다. 도감을 모을수록 STAFF 문 너머 2층 · 지하 창고 · 개발자 방이 하나씩 열립니다.</p>
   <div class="stat-row">
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.2/GolmokClaw-1.6.2.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.4/GolmokClaw-1.6.4.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,336,801바이트 (39.4MiB) · 1.6.2 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.6.2 (2026-12-06) · 작성 2026-12-02</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,357,281바이트 (39.4MiB) · 1.6.4 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.6.4 (2026-12-07) · 작성 2026-12-02</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -316,6 +316,8 @@
       <li>메뉴의 기록 지우기는 인형 · 코인 · 행운 램프만 처음으로 돌리고 설정은 그대로 둡니다. 지우기 전에 한 번 더 묻습니다.</li>
       <li><strong>기록 옮기기</strong>: 메뉴에서 기록을 글자 코드로 복사하고, 다른 기기의 같은 메뉴에서 붙여 넣어 가져옵니다. 코드가 잘리거나 바뀌면 거절하고, 가져오기 전에 도감 · 인형 · 코인 수를 보여 주며 한 번 더 묻습니다. 설정은 옮기지 않습니다.</li>
       <li><strong>인형 선물</strong>: 메뉴에서 겹친 인형(2개 이상) 하나를 골라 선물 코드를 만들면 그 인형이 하나 빠지고 코드가 복사됩니다. 받는 사람은 같은 메뉴에서 붙여 넣어 받습니다. 바뀐 코드는 거절하고, 한 기기에서 같은 코드는 한 번만 받을 수 있습니다.</li>
+      <li><strong>코인 선물 · 선물함</strong>: 메뉴 › 선물에서 코인 5 · 10 · 20 · 50개를 선물 코드(예: CN-10-ABCDEF-1A2B3C)로 만들면 그만큼 코인이 빠집니다. 받는 사람은 선물함에 코드를 치거나 붙여 넣어 받고, 받은 뒤 코인이 99개를 넘으면 받지 않습니다. 같은 코드는 한 번만 받을 수 있습니다.</li>
+      <li><strong>내 방 액자</strong>: 액자 앞에서 사용하면 직접 찍은 사진을 최근 것부터 차례로 걸고, 마지막 사진 다음에는 원래 그림으로 돌아갑니다. 고른 사진은 다음에 와도 그대로 걸려 있습니다.</li>
     </ul>
   </div>
 
@@ -376,9 +378,9 @@
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.2.exe</td><td class="num">41,478,718</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.2-windows.zip</td><td class="num">52,632,101</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.2.apk</td><td class="num">41,336,801</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.4.exe</td><td class="num">41,500,291</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.4-windows.zip</td><td class="num">52,650,759</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.4.apk</td><td class="num">41,357,281</td></tr>
         </tbody>
       </table>
     </div>
@@ -394,6 +396,8 @@
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.6.4</td><td class="nowrap">2026. 12. 7.</td><td>인형뽑기 출구를 새로 만들었습니다(검은 테두리와 위 경첩 반투명 덮개의 꺼내는 곳, 구멍부터 곧게 떨어지는 어두운 통로, 투명 아크릴 가림막과 위아래 마감대 · 모서리 기둥). 직원 통로 계단과 복도 천장, 2층 계단 끝, 지하 안쪽 방 수납 주머니, 기계 바닥판의 겹친 면과 에그 뽑기 계란끼리 파고들던 충돌 모양을 고치고, 걸레와 침대를 다듬었습니다. 다운로드 페이지 사진을 모두 새로 찍었습니다.</td></tr>
+          <tr><td class="nowrap">v1.6.3</td><td class="nowrap">2026. 12. 7.</td><td>코인 선물 코드와 선물함, 쪽마다 이름이 붙은 메뉴 정리, 에어컨 조작기의 습도 · 자동 바람 · 스윙 · 꺼짐 예약과 보이는 바람 · 소리, 내 방 액자에 직접 찍은 사진 걸기, 미닫이 창문 · 새 침대 · 콘센트, 소화기 · 걸레와 양동이 · 환풍구 · 가방 새 모델, 기계 · 선반 · 계단 · 문틀의 겹친 모델 수정.</td></tr>
           <tr><td class="nowrap">v1.6.2</td><td class="nowrap">2026. 12. 6.</td><td>뽑기 기계를 안쪽 벽에 붙이고 앞벽에 게시판(이용 안내 · 뽑기 꿀팁 · 영업 시간), 기기 위치 기반 동네 날씨와 날씨 지역 설정, 초 단위 시계, 열린 천장(덕트 · 스프링클러 · 케이블 트레이 · 스포트 조명 · 4방향 천장형 에어컨), 작동하는 조명 스위치와 에어컨 조작기, 의자 · 휴지통 · 화분 · 동전 교환기 재모델링, 뽑기 시점 5가지(앞 · 옆 · 위 · 왼쪽 대각선 · 오른쪽 대각선), 인형 출구 가림막과 인형 겹침 수정, 지하 창고 모델 · 계단 정리와 EPS실 문, 2층 바닥 · 벽 마감과 한정 선반 겹침 수정, 내 방과 골목 건너편 건물 새 단장, 메뉴 간소화.</td></tr>
           <tr><td class="nowrap">v1.6.1</td><td class="nowrap">2026. 12. 6.</td><td>가게 배치 정리(뽑기 기계 다섯 대 중 1층 네 대를 안쪽 벽 한 줄로, 선반 · 에그 도감 · 열쇠고리 판은 왼쪽 벽, 동전 교환기 · 도장 카드는 오른쪽 벽), 가구 겹침 자동 검사, 새 칠판과 지역 날씨, 디지털 벽시계, 개발자 방 손글씨 글꼴(개구), 에그 뽑기 위쪽 에그가 늘 같던 문제 수정, 글씨 · 이름표 겹침 · CCTV · 메뉴 배치 수정.</td></tr>
           <tr><td class="nowrap">v1.6.0</td><td class="nowrap">2026. 12. 6.</td><td>Google 로그인 · 게스트 시작과 같은 계정의 폰 · PC 기록 맞추기, 한 주에 8종씩 바뀌는 한정판 에그, 시간 선물 · 바닥 코인, 서울의 지금 날씨와 시간, 양옆으로 넓힌 가게, 더 사실적인 기계와 방(재질 · 그림자 · 빛)</td></tr>

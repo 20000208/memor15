@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.6.1 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.6.2 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,7 +49,7 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.6.1</p>
+  <p class="eyebrow">개발 명세서 · v1.6.2</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
   <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 다섯 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다. 도감을 모을수록 STAFF 문 너머 2층 · 지하 창고 · 개발자 방이 하나씩 열립니다.</p>
   <div class="stat-row">
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.1/GolmokClaw-1.6.1.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.2/GolmokClaw-1.6.2.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,291,745바이트 (39.4MiB) · 1.6.1 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.6.1 (2026-12-06) · 작성 2026-12-02</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,336,801바이트 (39.4MiB) · 1.6.2 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.6.2 (2026-12-06) · 작성 2026-12-02</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -300,7 +300,7 @@
     <ul>
       <li><strong>출석 선물</strong>: 날마다 처음 들어오면 코인 5개를 받습니다.</li>
       <li><strong>오늘의 기계</strong>: 1층 네 대 가운데 하루에 한 대는 집게 힘이 조금 셉니다. 문 옆 칠판과 기계 전광판에 적혀 있습니다.</li>
-      <li><strong>바깥 날씨</strong>: 게임을 켜면 인터넷 연결로 어림잡은 대략적인 지역의 지금 날씨(맑음 · 흐림 · 비 · 눈)와 기온을 받아 와 1층 칠판(예: “맑음 3° · 춘천 · 밤”),  유리문과 2층 창밖에 보이고, 하늘은 시간에 따라 새벽 · 낮 · 저녁 · 밤으로 바뀝니다. 지역을 알 수 없으면 서울 날씨를, 날씨를 받지 못하면 그날 정해진 날씨를 씁니다. 지역은 어디에도 저장하지 않습니다. 문 옆 벽의 디지털 시계는 지금 시각과 날짜를 1초마다 보여 줍니다. 비 오는 날에는 빗소리가 납니다.</li>
+      <li><strong>바깥 날씨</strong>: 게임을 켜면 지금 있는 동네의 날씨(맑음 · 흐림 · 비 · 눈)와 기온을 받아 와 1층 칠판(예: “맑음 3° · 서울 관악구 · 밤”), 유리문과 2층 창밖에 보이고, 하늘은 시간에 따라 새벽 · 낮 · 저녁 · 밤으로 바뀝니다. 위치는 기기의 위치 서비스(Windows 위치 서비스, 안드로이드는 처음 한 번 묻는 대략적인 위치 권한)로 알아내고, 안 되면 인터넷 연결로 어림잡습니다. 좌표는 소수 둘째 자리(약 1km)로 줄여 동네 이름과 날씨를 물을 때만 보내며 어디에도 저장하지 않습니다. 설정의 “날씨 지역”에서 27개 도시 중 하나를 직접 고를 수 있습니다. 지역을 알 수 없으면 서울 날씨를, 날씨를 받지 못하면 그날 정해진 날씨를 씁니다. 문 옆 벽의 디지털 시계는 시 · 분 · 초와 날짜를 보여 줍니다. 문 옆 스위치는 천장 등과 스포트 조명을 따로 켜고 끄고, 그 위의 에어컨 조작기는 전원 · 운전 모드(냉방 · 난방 · 송풍 · 제습) · 설정 온도(18~30°) · 바람 세기를 바꿉니다. 켜면 천장형 에어컨의 날개가 열려 흔들리고, 조작기의 현재 온도가 설정 온도 쪽으로 움직입니다. 비 오는 날에는 빗소리가 납니다.</li>
       <li><strong>겹친 인형 바꾸기</strong>: 같은 인형을 하나씩만 남기고 나머지를 코인으로 바꿉니다. 드문 인형은 3개, 나머지는 1개입니다.</li>
       <li><strong>내 기록 영수증</strong>: 해 본 횟수, 뽑은 인형, 성공률, 가장 길게 연속으로 뽑은 횟수, 가게에 온 날, 기계별 판 수와 뽑은 수, 제일 많이 뽑은 인형, 도감, 코인을 영수증으로 보여 줍니다.</li>
       <li><strong>연습 모드</strong>: 메뉴에서 켜면 코인을 쓰지 않고, 집은 인형은 기계에 다시 넣습니다. 기록과 행운 램프에는 들어가지 않습니다.</li>
@@ -376,9 +376,9 @@
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.1.exe</td><td class="num">41,434,125</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.1-windows.zip</td><td class="num">52,586,243</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.1.apk</td><td class="num">41,291,745</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.2.exe</td><td class="num">41,478,718</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.2-windows.zip</td><td class="num">52,632,101</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.2.apk</td><td class="num">41,336,801</td></tr>
         </tbody>
       </table>
     </div>
@@ -394,6 +394,7 @@
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.6.2</td><td class="nowrap">2026. 12. 6.</td><td>뽑기 기계를 안쪽 벽에 붙이고 앞벽에 게시판(이용 안내 · 뽑기 꿀팁 · 영업 시간), 기기 위치 기반 동네 날씨와 날씨 지역 설정, 초 단위 시계, 열린 천장(덕트 · 스프링클러 · 케이블 트레이 · 스포트 조명 · 4방향 천장형 에어컨), 작동하는 조명 스위치와 에어컨 조작기, 의자 · 휴지통 · 화분 · 동전 교환기 재모델링, 뽑기 시점 5가지(앞 · 옆 · 위 · 왼쪽 대각선 · 오른쪽 대각선), 인형 출구 가림막과 인형 겹침 수정, 지하 창고 모델 · 계단 정리와 EPS실 문, 2층 바닥 · 벽 마감과 한정 선반 겹침 수정, 내 방과 골목 건너편 건물 새 단장, 메뉴 간소화.</td></tr>
           <tr><td class="nowrap">v1.6.1</td><td class="nowrap">2026. 12. 6.</td><td>가게 배치 정리(뽑기 기계 다섯 대 중 1층 네 대를 안쪽 벽 한 줄로, 선반 · 에그 도감 · 열쇠고리 판은 왼쪽 벽, 동전 교환기 · 도장 카드는 오른쪽 벽), 가구 겹침 자동 검사, 새 칠판과 지역 날씨, 디지털 벽시계, 개발자 방 손글씨 글꼴(개구), 에그 뽑기 위쪽 에그가 늘 같던 문제 수정, 글씨 · 이름표 겹침 · CCTV · 메뉴 배치 수정.</td></tr>
           <tr><td class="nowrap">v1.6.0</td><td class="nowrap">2026. 12. 6.</td><td>Google 로그인 · 게스트 시작과 같은 계정의 폰 · PC 기록 맞추기, 한 주에 8종씩 바뀌는 한정판 에그, 시간 선물 · 바닥 코인, 서울의 지금 날씨와 시간, 양옆으로 넓힌 가게, 더 사실적인 기계와 방(재질 · 그림자 · 빛)</td></tr>
           <tr><td class="nowrap">v1.5.0</td><td class="nowrap">2026. 12. 2.</td><td>게임 안에서 바로 업데이트 (파일 크기 · SHA-256 확인, Windows exe 교체 후 다시 시작, 안드로이드 설치 화면)</td></tr>

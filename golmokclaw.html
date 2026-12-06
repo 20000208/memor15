@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.5.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.6.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,7 +49,7 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.5.0</p>
+  <p class="eyebrow">개발 명세서 · v1.6.0</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
   <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 다섯 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다. 도감을 모을수록 STAFF 문 너머 2층 · 지하 창고 · 개발자 방이 하나씩 열립니다.</p>
   <div class="stat-row">
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.5.0/GolmokClaw-1.5.0.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.0/GolmokClaw-1.6.0.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 36,939,296바이트 (35.2MiB) · 1.5.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.5.0 (2026-12-02) · 작성 2026-12-02</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 39,612,173바이트 (37.8MiB) · 1.6.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.6.0 (2026-12-06) · 작성 2026-12-02</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -211,7 +211,7 @@
     <ul>
       <li><strong>계란이</strong>(2번 기계): 노른자에 감은 눈 두 줄과 작은 “c” 입이 있는 납작한 계란 프라이 인형입니다. 납작해서 집기 어렵습니다.</li>
       <li><strong>에그 302종</strong>(3번 기계): 계란이의 모험 옷장에 있는 계란 302종을 그 게임의 그림 그대로 입힌 계란 인형입니다. 앞면에는 웃는 얼굴과 무늬, 뒷면에는 무늬만 있고, 모자 · 귀 · 고리 같은 장식은 껍질 밖으로 튀어나와 있습니다.</li>
-      <li>플레이어 계란 199종이 대부분이고, 운영진 전용 계란 103종은 4분의 1 정도로 드물게 나옵니다.</li>
+      <li>플레이어 계란 199종은 늘 들어 있고, 운영진 전용 계란 103종은 한정판 에그로 한 주에 8종씩 돌아가며 들어가 4분의 1 정도로 드물게 나옵니다. 13주면 103종이 모두 한 번씩 들어갑니다.</li>
     </ul>
   </div>
 
@@ -234,6 +234,8 @@
     <ul>
       <li>처음에 코인 10개로 시작하고, 30초마다 1개씩 다시 생겨 10개까지 모입니다. 게임을 꺼 둔 동안에도 시간이 흐릅니다.</li>
       <li>한 기계의 인형을 모두 모으면 선물로 코인 10개를 받습니다. 선물로 받은 코인은 10개를 넘어도 그대로 남습니다.</li>
+      <li><strong>시간 선물</strong>: 동전 교환기에서 한 시간마다 코인 5개를 받습니다.</li>
+      <li><strong>바닥 코인</strong>: 가게 바닥에 가끔 은색 코인(1개)이나 금빛 코인(3개)이 떨어져 있고, 지나가면 줍습니다.</li>
       <li>남은 코인과 다음 코인까지 남은 시간은 화면 오른쪽 아래와 동전 교환기 화면에서 볼 수 있습니다.</li>
     </ul>
   </div>
@@ -298,7 +300,7 @@
     <ul>
       <li><strong>출석 선물</strong>: 날마다 처음 들어오면 코인 5개를 받습니다.</li>
       <li><strong>오늘의 기계</strong>: 1층 네 대 가운데 하루에 한 대는 집게 힘이 조금 셉니다. 문 옆 칠판과 기계 전광판에 적혀 있습니다.</li>
-      <li><strong>바깥 날씨</strong>: 날마다 맑음 · 비 · 눈(겨울) 가운데 하나가 정해져 유리문과 2층 창밖에 보이고, 비 오는 날에는 빗소리가 납니다. 새벽 4~7시에는 하늘빛이 밝아집니다.</li>
+      <li><strong>바깥 날씨</strong>: 게임을 켜면 서울의 지금 날씨(맑음 · 흐림 · 비 · 눈)와 기온을 받아 와 유리문과 2층 창밖에 보이고, 하늘은 시간에 따라 새벽 · 낮 · 저녁 · 밤으로 바뀝니다. 날씨를 받지 못하면 그날 정해진 날씨를 씁니다. 비 오는 날에는 빗소리가 납니다.</li>
       <li><strong>겹친 인형 바꾸기</strong>: 같은 인형을 하나씩만 남기고 나머지를 코인으로 바꿉니다. 드문 인형은 3개, 나머지는 1개입니다.</li>
       <li><strong>내 기록 영수증</strong>: 해 본 횟수, 뽑은 인형, 성공률, 가장 길게 연속으로 뽑은 횟수, 가게에 온 날, 기계별 판 수와 뽑은 수, 제일 많이 뽑은 인형, 도감, 코인을 영수증으로 보여 줍니다.</li>
       <li><strong>연습 모드</strong>: 메뉴에서 켜면 코인을 쓰지 않고, 집은 인형은 기계에 다시 넣습니다. 기록과 행운 램프에는 들어가지 않습니다.</li>
@@ -309,6 +311,7 @@
   <div class="card" id="gc-save">
     <h3>17. 기록</h3>
     <ul>
+      <li><strong>로그인</strong>: 처음 켜면 Google 계정으로 로그인하거나 게스트로 시작합니다. 로그인은 그 기기에 기억되어 다음부터 바로 시작하고, 같은 계정으로 로그인한 폰 · PC와 기록을 맞춥니다. 기록을 맞추는 데에는 계정 이메일과 게임 기록만 씁니다.</li>
       <li>코인, 뽑은 인형, 기계별 행운 램프, 설정이 기기에 저장됩니다. 찍은 사진은 기록과 따로 사진 폴더에 저장되어, 기록을 지워도 남습니다.</li>
       <li>메뉴의 기록 지우기는 인형 · 코인 · 행운 램프만 처음으로 돌리고 설정은 그대로 둡니다. 지우기 전에 한 번 더 묻습니다.</li>
       <li><strong>기록 옮기기</strong>: 메뉴에서 기록을 글자 코드로 복사하고, 다른 기기의 같은 메뉴에서 붙여 넣어 가져옵니다. 코드가 잘리거나 바뀌면 거절하고, 가져오기 전에 도감 · 인형 · 코인 수를 보여 주며 한 번 더 묻습니다. 설정은 옮기지 않습니다.</li>
@@ -373,9 +376,9 @@
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.5.0.exe</td><td class="num">37,180,482</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.5.0-windows.zip</td><td class="num">48,266,846</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.5.0.apk</td><td class="num">36,939,296</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.0.exe</td><td class="num">39,819,375</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.0-windows.zip</td><td class="num">50,914,631</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.0.apk</td><td class="num">39,612,173</td></tr>
         </tbody>
       </table>
     </div>
@@ -391,6 +394,7 @@
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.6.0</td><td class="nowrap">2026. 12. 6.</td><td>Google 로그인 · 게스트 시작과 같은 계정의 폰 · PC 기록 맞추기, 한 주에 8종씩 바뀌는 한정판 에그, 시간 선물 · 바닥 코인, 서울의 지금 날씨와 시간, 양옆으로 넓힌 가게, 더 사실적인 기계와 방(재질 · 그림자 · 빛)</td></tr>
           <tr><td class="nowrap">v1.5.0</td><td class="nowrap">2026. 12. 2.</td><td>게임 안에서 바로 업데이트 (파일 크기 · SHA-256 확인, Windows exe 교체 후 다시 시작, 안드로이드 설치 화면)</td></tr>
           <tr><td class="nowrap">v1.4.0</td><td class="nowrap">2026. 12. 2.</td><td>캡슐 뽑기와 열쇠고리 12종, 도장 카드, 봄 · 여름 한정 인형 8종과 계절 순환, 내 방, 인형 선물 코드, 꾸미기 가게, 도감 단계 보상 · 엔딩 · 트로피, 그래픽 자동 맞춤</td></tr>
           <tr><td class="nowrap">v1.3.0</td><td class="nowrap">2026. 12. 1.</td><td>STAFF 문 너머(직원 통로, 지하 창고, 2층 한정 기계, 개발자 방), 한정 인형 8종, 인형 자세히 보기, 출석 선물 · 오늘의 기계 · 바깥 날씨, 겹친 인형 바꾸기 · 영수증, 연습 모드, 기록 옮기기, 사진 테두리</td></tr>

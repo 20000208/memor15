@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.6.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.6.1 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,13 +49,13 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.6.0</p>
+  <p class="eyebrow">개발 명세서 · v1.6.1</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
   <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 다섯 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다. 도감을 모을수록 STAFF 문 너머 2층 · 지하 창고 · 개발자 방이 하나씩 열립니다.</p>
   <div class="stat-row">
     <div class="stat"><span class="stat-num">3</span><span class="stat-label">뽑기 기계</span></div>
     <div class="stat"><span class="stat-num">313</span><span class="stat-label">인형 종류</span></div>
-    <div class="stat"><span class="stat-num">30초</span><span class="stat-label">코인 1개</span></div>
+    <div class="stat"><span class="stat-num">20초</span><span class="stat-label">코인 1개</span></div>
     <div class="stat"><span class="stat-num">5</span><span class="stat-label">행운 램프</span></div>
   </div>
   <div class="nav-pills">
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.0/GolmokClaw-1.6.0.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.6.1/GolmokClaw-1.6.1.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 39,612,173바이트 (37.8MiB) · 1.6.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.6.0 (2026-12-06) · 작성 2026-12-02</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,291,745바이트 (39.4MiB) · 1.6.1 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.6.1 (2026-12-06) · 작성 2026-12-02</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -139,8 +139,8 @@
         <tbody>
           <tr><td class="nowrap">1번</td><td class="nowrap"><strong>인형뽑기</strong></td><td class="nowrap">빨강</td><td>골목 친구들 10종</td><td class="nowrap">안쪽 벽 가운데</td></tr>
           <tr><td class="nowrap">2번</td><td class="nowrap"><strong>계란이</strong></td><td class="nowrap">노랑</td><td>계란이 1종 (간판 위에 계란이 그림)</td><td class="nowrap">안쪽 벽 왼쪽</td></tr>
-          <tr><td class="nowrap">3번</td><td class="nowrap"><strong>에그 뽑기</strong></td><td class="nowrap">보라</td><td>계란이의 모험 계란 302종 (간판 위에 자수정 운영진 계란)</td><td class="nowrap">오른쪽 벽</td></tr>
-          <tr><td class="nowrap">4번</td><td class="nowrap"><strong>바다 친구들</strong></td><td class="nowrap">청록</td><td>바다 친구들 5종 (간판 위에 문어 인형)</td><td class="nowrap">왼쪽 벽</td></tr>
+          <tr><td class="nowrap">3번</td><td class="nowrap"><strong>에그 뽑기</strong></td><td class="nowrap">보라</td><td>계란이의 모험 계란 302종 (간판 위에 자수정 운영진 계란)</td><td class="nowrap">안쪽 벽 오른쪽</td></tr>
+          <tr><td class="nowrap">4번</td><td class="nowrap"><strong>바다 친구들</strong></td><td class="nowrap">청록</td><td>바다 친구들 5종 (간판 위에 문어 인형)</td><td class="nowrap">안쪽 벽 맨 오른쪽</td></tr>
           <tr><td class="nowrap">5번</td><td class="nowrap"><strong>한정 기계</strong></td><td class="nowrap">하양 · 주황</td><td>2주마다 바뀌는 한정 인형 4종 (간판 위에 눈사람 · 붕어빵 인형)</td><td class="nowrap">2층</td></tr>
         </tbody>
       </table>
@@ -232,7 +232,7 @@
   <div class="card" id="gc-coins">
     <h3>10. 코인</h3>
     <ul>
-      <li>처음에 코인 10개로 시작하고, 30초마다 1개씩 다시 생겨 10개까지 모입니다. 게임을 꺼 둔 동안에도 시간이 흐릅니다.</li>
+      <li>처음에 코인 10개로 시작하고, 20초마다 1개씩 다시 생겨 15개까지 모입니다. 게임을 꺼 둔 동안에도 시간이 흐릅니다.</li>
       <li>한 기계의 인형을 모두 모으면 선물로 코인 10개를 받습니다. 선물로 받은 코인은 10개를 넘어도 그대로 남습니다.</li>
       <li><strong>시간 선물</strong>: 동전 교환기에서 한 시간마다 코인 5개를 받습니다.</li>
       <li><strong>바닥 코인</strong>: 가게 바닥에 가끔 은색 코인(1개)이나 금빛 코인(3개)이 떨어져 있고, 지나가면 줍습니다.</li>
@@ -300,7 +300,7 @@
     <ul>
       <li><strong>출석 선물</strong>: 날마다 처음 들어오면 코인 5개를 받습니다.</li>
       <li><strong>오늘의 기계</strong>: 1층 네 대 가운데 하루에 한 대는 집게 힘이 조금 셉니다. 문 옆 칠판과 기계 전광판에 적혀 있습니다.</li>
-      <li><strong>바깥 날씨</strong>: 게임을 켜면 서울의 지금 날씨(맑음 · 흐림 · 비 · 눈)와 기온을 받아 와 유리문과 2층 창밖에 보이고, 하늘은 시간에 따라 새벽 · 낮 · 저녁 · 밤으로 바뀝니다. 날씨를 받지 못하면 그날 정해진 날씨를 씁니다. 비 오는 날에는 빗소리가 납니다.</li>
+      <li><strong>바깥 날씨</strong>: 게임을 켜면 인터넷 연결로 어림잡은 대략적인 지역의 지금 날씨(맑음 · 흐림 · 비 · 눈)와 기온을 받아 와 1층 칠판(예: “맑음 3° · 춘천 · 밤”),  유리문과 2층 창밖에 보이고, 하늘은 시간에 따라 새벽 · 낮 · 저녁 · 밤으로 바뀝니다. 지역을 알 수 없으면 서울 날씨를, 날씨를 받지 못하면 그날 정해진 날씨를 씁니다. 지역은 어디에도 저장하지 않습니다. 문 옆 벽의 디지털 시계는 지금 시각과 날짜를 1초마다 보여 줍니다. 비 오는 날에는 빗소리가 납니다.</li>
       <li><strong>겹친 인형 바꾸기</strong>: 같은 인형을 하나씩만 남기고 나머지를 코인으로 바꿉니다. 드문 인형은 3개, 나머지는 1개입니다.</li>
       <li><strong>내 기록 영수증</strong>: 해 본 횟수, 뽑은 인형, 성공률, 가장 길게 연속으로 뽑은 횟수, 가게에 온 날, 기계별 판 수와 뽑은 수, 제일 많이 뽑은 인형, 도감, 코인을 영수증으로 보여 줍니다.</li>
       <li><strong>연습 모드</strong>: 메뉴에서 켜면 코인을 쓰지 않고, 집은 인형은 기계에 다시 넣습니다. 기록과 행운 램프에는 들어가지 않습니다.</li>
@@ -376,9 +376,9 @@
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.0.exe</td><td class="num">39,819,375</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.0-windows.zip</td><td class="num">50,914,631</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.0.apk</td><td class="num">39,612,173</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.6.1.exe</td><td class="num">41,434,125</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.6.1-windows.zip</td><td class="num">52,586,243</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.6.1.apk</td><td class="num">41,291,745</td></tr>
         </tbody>
       </table>
     </div>
@@ -394,6 +394,7 @@
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.6.1</td><td class="nowrap">2026. 12. 6.</td><td>가게 배치 정리(뽑기 기계 다섯 대 중 1층 네 대를 안쪽 벽 한 줄로, 선반 · 에그 도감 · 열쇠고리 판은 왼쪽 벽, 동전 교환기 · 도장 카드는 오른쪽 벽), 가구 겹침 자동 검사, 새 칠판과 지역 날씨, 디지털 벽시계, 개발자 방 손글씨 글꼴(개구), 에그 뽑기 위쪽 에그가 늘 같던 문제 수정, 글씨 · 이름표 겹침 · CCTV · 메뉴 배치 수정.</td></tr>
           <tr><td class="nowrap">v1.6.0</td><td class="nowrap">2026. 12. 6.</td><td>Google 로그인 · 게스트 시작과 같은 계정의 폰 · PC 기록 맞추기, 한 주에 8종씩 바뀌는 한정판 에그, 시간 선물 · 바닥 코인, 서울의 지금 날씨와 시간, 양옆으로 넓힌 가게, 더 사실적인 기계와 방(재질 · 그림자 · 빛)</td></tr>
           <tr><td class="nowrap">v1.5.0</td><td class="nowrap">2026. 12. 2.</td><td>게임 안에서 바로 업데이트 (파일 크기 · SHA-256 확인, Windows exe 교체 후 다시 시작, 안드로이드 설치 화면)</td></tr>
           <tr><td class="nowrap">v1.4.0</td><td class="nowrap">2026. 12. 2.</td><td>캡슐 뽑기와 열쇠고리 12종, 도장 카드, 봄 · 여름 한정 인형 8종과 계절 순환, 내 방, 인형 선물 코드, 꾸미기 가게, 도감 단계 보상 · 엔딩 · 트로피, 그래픽 자동 맞춤</td></tr>

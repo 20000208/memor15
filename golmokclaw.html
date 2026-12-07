@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="골목 뽑기방 v1.7.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
+<meta name="description" content="골목 뽑기방 v1.8.0 — 늦은 밤 골목의 인형뽑기 가게를 걸어 다니며 다섯 대의 기계에서 인형을 뽑는 3D 게임의 개발 명세서">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>골목 뽑기방 개발 명세서</title>
@@ -49,7 +49,7 @@
 <!-- ═══════ PAGE HEADER ═══════ -->
 <section class="landing" id="top" aria-labelledby="pageTitle">
  <div class="landing-inner">
-  <p class="eyebrow">개발 명세서 · v1.7.0</p>
+  <p class="eyebrow">개발 명세서 · v1.8.0</p>
   <h1 class="landing-title" id="pageTitle">골목 뽑기방</h1>
   <p class="landing-sub">늦은 밤 골목의 작은 인형뽑기 가게를 <strong>1인칭으로 걸어 다니며</strong> 다섯 대의 뽑기 기계에서 인형을 뽑는 3D 게임. 집게는 실제처럼 흔들리고 미끄러지며, 뽑은 인형은 가게 선반과 에그 도감에 모이고, 마음에 드는 장면은 사진으로 남깁니다. 도감을 모을수록 STAFF 문 너머 2층 · 지하 창고 · 개발자 방이 하나씩 열립니다.</p>
   <div class="stat-row">
@@ -67,11 +67,11 @@
   <div class="ext-links">
     <a class="ext-link" href="https://eunyool10.github.io/GolmokClaw/" target="_blank" rel="noopener">웹사이트 바로가기
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
-    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.7.0/GolmokClaw-1.7.0.apk">APK 다운로드
+    <a class="ext-link ext-link-sub" href="https://github.com/EunYool10/GolmokClaw/releases/download/v1.8.0/GolmokClaw-1.8.0.apk">APK 다운로드
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
   </div>
-  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,419,019바이트 (39.5MiB) · 1.7.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
-  <p class="doc-meta">기준: v1.7.0 (2026-12-07) · 작성 2026-12-02</p>
+  <p class="ext-note">APK: 안드로이드 7.0 이상 · 41,496,992바이트 (39.6MiB) · 1.8.0 · 게임 전체가 휴대폰에 설치되고, 새 버전이 나오면 게임에서 알려 줍니다.</p>
+  <p class="doc-meta">기준: v1.8.0 (2026-12-07) · 작성 2026-12-02</p>
   <p class="landing-hint"><kbd>/</kbd> 키를 눌러 목차와 내용을 바로 검색할 수 있습니다.</p>
  </div>
 </section>
@@ -267,12 +267,14 @@
           <tr><td>STAFF 문 · 직원 통로</td><td class="num">8종</td><td>가게 안쪽 왼쪽 구석의 문. 통로에 위로 가는 계단과 지하로 내려가는 계단, 직원 안내문, 내 방 문</td></tr>
           <tr><td>지하 창고</td><td class="num">15종</td><td>인형 상자 선반, 천을 덮은 1호기, 안쪽의 잠긴 문</td></tr>
           <tr><td>2층</td><td class="num">25종</td><td>STAFF 상위 키로 여는 문. 5번 한정 기계, 한정 인형 진열장, 창밖 골목, 쉼터, 놀이방, 직원 사물함 방</td></tr>
+          <tr><td>3층 상황실</td><td class="num">25종</td><td>2층 오른쪽 벽의 문. CCTV 11대의 영상 벽, 관제 콘솔, 녹화 장비 랙</td></tr>
           <tr><td>개발자 방</td><td class="num">40종</td><td>창고 안쪽 방. 책상과 컴퓨터(개발 노트), 처음 만든 인형 선반, “YOOL 제작” 쿠션. 처음 들어오면 코인 20개</td></tr>
         </tbody>
       </table>
     </div>
     <ul>
-      <li><strong>2층 쉼터</strong>: 음료 자판기(6가지, 코인 1개, 마셔 본 음료 수 기록), 정수기, 소파와 탁자. 소파에 앉으면 창밖을 보는 시점으로 바뀝니다.</li>
+      <li><strong>3층 상황실</strong>: 휘어진 영상 벽(대형 화면 · 전광판 · 시계)과 책상 모니터에 CCTV 11대(돔 · 불릿 · 하우징 · 회전형 · 소형)의 영상이 실시간으로 나옵니다. 카메라마다 따로 렌더링하고, 상황실에 있을 때만 한 프레임에 한 대씩 돌아가며 갱신합니다. 관제 콘솔에 앉으면 카메라 선택, 회전형 카메라의 좌우 · 상하 회전과 4단계 확대를 할 수 있습니다. 가게 앞 전봇대에 CCTV 분배함이 있습니다.</li>
+      <li><strong>2층 쉼터</strong>: 음료 자판기(6가지, 코인 1개, 마셔 본 음료 수 기록), 생수통 정수기, 쿠션 소파와 나무 탁자, 펜던트 조명. 2층 천장에 덕트 · 스프링클러 · 조명 · 천장형 에어컨 두 대가 있고, 2층 · 놀이방 조명 스위치와 1층과 따로 도는 에어컨 조작기가 있습니다. 소파에 앉으면 창밖을 보는 시점으로 바뀝니다.</li>
       <li><strong>2층 놀이방</strong>(5번 기계 뒤쪽 길): 캡슐 기계 3대(열쇠고리 코인 2 · 배지 10종 코인 2 · 작은 피규어 10종 코인 3)와 배지 판 · 피규어 진열장, 사진 부스(코인 2, 고른 인형을 받침에 앉혀 3 · 2 · 1 촬영, 배경 4가지, 날짜 테두리 사진을 사진첩에 저장), 경품 교환소(겹친 인형 3개 → 아직 없는 인형 1개, 10개 → 큰 인형 1개, 카운터 뒤 선반에 최근 8개), 펀치 세기(게이지 타이밍, 900점 이상 코인 반환)와 박자 맞추기(오늘 날짜로 정해지는 32박 악보, 세 줄, 90점 이상 코인 반환). 두 게임은 최고 기록을 저장합니다.</li>
       <li><strong>직원 사물함 방</strong>: 놀이방 오른쪽 문 안. 사물함 6칸을 열고 닫을 수 있고, 날마다 정해지는 한 칸에 코인 2개 봉투가 하루 한 번 들어 있습니다.</li>
       <li>도감은 지금까지 모은 인형 · 열쇠고리 · 배지 · 작은 피규어의 종류 수(366종 중)입니다. 문마다 잠금 표시등이 빨강 · 초록으로 상태를 보여 주고, 문 앞에서 필요한 도감 수를 알려 줍니다.</li>
@@ -381,9 +383,9 @@
       <table>
         <thead><tr><th scope="col">기기</th><th scope="col">파일</th><th scope="col" class="num">크기 (바이트)</th></tr></thead>
         <tbody>
-          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.7.0.exe</td><td class="num">41,559,602</td></tr>
-          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.7.0-windows.zip</td><td class="num">52,713,889</td></tr>
-          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.7.0.apk</td><td class="num">41,419,019</td></tr>
+          <tr><td>Windows 설치 프로그램</td><td class="nowrap">GolmokClaw-Setup-1.8.0.exe</td><td class="num">41,635,410</td></tr>
+          <tr><td>Windows 압축 파일</td><td class="nowrap">GolmokClaw-1.8.0-windows.zip</td><td class="num">52,790,708</td></tr>
+          <tr><td>안드로이드 앱</td><td class="nowrap">GolmokClaw-1.8.0.apk</td><td class="num">41,496,992</td></tr>
         </tbody>
       </table>
     </div>
@@ -399,6 +401,7 @@
       <table>
         <thead><tr><th scope="col">버전</th><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
         <tbody>
+          <tr><td class="nowrap">v1.8.0</td><td class="nowrap">2026. 12. 7.</td><td>3층 CCTV 상황실을 열었습니다: CCTV 11대의 실시간 영상 벽과 관제 콘솔(카메라 선택 · 회전 · 확대). 2층 쉼터 · 천장 · 조명 스위치 · 2층 에어컨을 새로 만들고 5번 기계를 옮겼습니다. 전기 분전함 열기, EPS실 내부(관리자 계정), 골목과 창밖 풍경을 더하고, 직원 문 · 진열대 겹침과 벽 너머로 보이던 안내를 고쳤습니다. 처음 장면은 한 번은 끝까지 봅니다.</td></tr>
           <tr><td class="nowrap">v1.7.0</td><td class="nowrap">2026. 12. 7.</td><td>2층을 넓혔습니다: 자판기 · 정수기 · 소파가 있는 쉼터, 캡슐 기계 3대(배지 10종 · 작은 피규어 10종 추가)와 배지 판 · 피규어 진열장, 사진 부스, 겹친 인형을 새 인형 · 큰 인형으로 바꾸는 경품 교환소, 펀치 세기 · 박자 맞추기 게임기, 하루 한 번 코인 봉투가 숨은 직원 사물함 방. 도감이 366종이 되었습니다.</td></tr>
           <tr><td class="nowrap">v1.6.4</td><td class="nowrap">2026. 12. 7.</td><td>인형뽑기 출구를 새로 만들었습니다(검은 테두리와 위 경첩 반투명 덮개의 꺼내는 곳, 구멍부터 곧게 떨어지는 어두운 통로, 투명 아크릴 가림막과 위아래 마감대 · 모서리 기둥). 직원 통로 계단과 복도 천장, 2층 계단 끝, 지하 안쪽 방 수납 주머니, 기계 바닥판의 겹친 면과 에그 뽑기 계란끼리 파고들던 충돌 모양을 고치고, 걸레와 침대를 다듬었습니다. 다운로드 페이지 사진을 모두 새로 찍었습니다.</td></tr>
           <tr><td class="nowrap">v1.6.3</td><td class="nowrap">2026. 12. 7.</td><td>코인 선물 코드와 선물함, 쪽마다 이름이 붙은 메뉴 정리, 에어컨 조작기의 습도 · 자동 바람 · 스윙 · 꺼짐 예약과 보이는 바람 · 소리, 내 방 액자에 직접 찍은 사진 걸기, 미닫이 창문 · 새 침대 · 콘센트, 소화기 · 걸레와 양동이 · 환풍구 · 가방 새 모델, 기계 · 선반 · 계단 · 문틀의 겹친 모델 수정.</td></tr>
